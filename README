@@ -1,0 +1,6 @@
+COMO RODAR:
+
+execute no cmd:
+
+pip install flask tinydb
+python main.py
